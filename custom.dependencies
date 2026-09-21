@@ -4,8 +4,8 @@
     "target_path": "device/xiaomi/sm8250-common"
   },
   {
-    "remote": "gitlab",
-    "repository": "NoPrincessHere/proprietary_vendor_xiaomi_alioth",
+    "remote": "github",
+    "repository": "NoFedsHere/proprietary_vendor_xiaomi_alioth",
     "target_path": "vendor/xiaomi/alioth"
   },
   {
