@@ -51,6 +51,10 @@ PRODUCT_PACKAGES += \
     CustomSystemUIOverlayDevice \
     SystemUIOverlayDevice
 
+# [alioth-local] Pixel colour list plus the classic presets and Sand
+PRODUCT_PACKAGES += \
+    AliothThemesStub
+
 # Shipping API level
 PRODUCT_SHIPPING_API_LEVEL := 30
 
